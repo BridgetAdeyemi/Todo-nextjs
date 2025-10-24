@@ -1,0 +1,4 @@
+{
+  "private": true,
+  "deprecated": "This package.json is kept for historical reasons. The project now uses Next.js API routes under app/api/todos. Remove this folder if not needed."
+}
